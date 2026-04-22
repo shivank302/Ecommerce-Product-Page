@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Commerce Product Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">Product Page</h1>
+
+<div class="container">
+
+<!-- IMAGE GALLERY -->
+
+<div class="gallery">
+
+<img id="mainImage" src="https://picsum.photos/400?1">
+
+<div class="thumbnails">
+
+<img src="https://picsum.photos/100?1" onclick="changeImage(this)">
+<img src="https://picsum.photos/100?2" onclick="changeImage(this)">
+<img src="https://picsum.photos/100?3" onclick="changeImage(this)">
+<img src="https://picsum.photos/100?4" onclick="changeImage(this)">
+
+</div>
+
+</div>
+
+
+<!-- PRODUCT DETAILS -->
+
+<div class="details">
+
+<h2>Wireless Headphones</h2>
+
+<p class="price">₹2999</p>
+
+<p class="rating">⭐⭐⭐⭐☆ (4.2)</p>
+
+<!-- VARIANTS -->
+
+<label>Color:</label>
+
+<select>
+<option>Black</option>
+<option>Blue</option>
+<option>Red</option>
+</select>
+
+<br><br>
+
+<label>Size:</label>
+
+<select>
+<option>Small</option>
+<option>Medium</option>
+<option>Large</option>
+</select>
+
+
+<br><br>
+
+<!-- BUTTONS -->
+
+<button class="cart" onclick="addToCart()">Add to Cart</button>
+
+<button class="buy" onclick="buyNow()">Buy Now</button>
+
+
+<!-- DESCRIPTION -->
+
+<h3>Description</h3>
+
+<p>
+High quality wireless headphones with noise cancellation,
+long battery life and comfortable design. Perfect for music,
+gaming and daily use.
+</p>
+
+
+<!-- REVIEWS -->
+
+<h3>Customer Reviews</h3>
+
+<div class="review">
+<p>⭐⭐⭐⭐⭐ Rahul</p>
+<p>Amazing sound quality.</p>
+</div>
+
+<div class="review">
+<p>⭐⭐⭐⭐ Priya</p>
+<p>Battery life is very good.</p>
+</div>
+
+<div class="review">
+<p>⭐⭐⭐⭐⭐ Aman</p>
+<p>Best headphones in this price range.</p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
